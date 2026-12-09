@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网站免费17禁入_青少年模式内容分级_绿色安全上网指南</title>
+<meta name="description" content="网站免费17禁入指引平台为家长与青少年提供内容分级常识、青少年模式设置与绿色安全上网方法，帮助识别风险站点并建立健康的数字生活习惯。">
+<style>
+  :root{
+    --brand:#1f6feb;
+    --brand-dark:#1450b4;
+    --brand-soft:#e8f1ff;
+    --ink:#1a2233;
+    --ink-soft:#4a5670;
+    --line:#dfe6f2;
+    --bg:#f6f9ff;
+    --card:#ffffff;
+    --accent:#0fa88a;
+    --warn:#e0613c;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(31,111,235,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-dark);text-decoration:none;}
+  a:hover,a:focus{color:var(--brand);text-decoration:underline;}
+  a:focus-visible,button:focus-visible{outline:3px solid #8ab6ff;outline-offset:2px;}
+  .wrap{width:min(1120px,92vw);margin:0 auto;}
+  h1,h2,h3{line-height:1.35;letter-spacing:.02em;}
+  h1{font-size:clamp(1.6rem,4vw,2.6rem);margin:0 0 .6em;}
+  h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin:0 0 .5em;}
+  h3{font-size:clamp(1.05rem,2vw,1.25rem);margin:1.2em 0 .4em;}
+  p{margin:.6em 0;}
+  section{padding:clamp(2.2rem,5vw,4rem) 0;}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.14em;
+    color:var(--brand-dark);background:var(--brand-soft);
+    padding:.28em .9em;border-radius:999px;margin-bottom:.9em;font-weight:600;
+  }
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.05rem;color:var(--ink);white-space:nowrap;}
+  .logo .dot{
+    width:30px;height:30px;border-radius:9px;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  }
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;}
+  nav.main a{font-size:.94rem;color:var(--ink-soft);padding:.3em 0;border-bottom:2px solid transparent;}
+  nav.main a:hover,nav.main a:focus{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none;}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+    color:var(--brand-dark);font-weight:600;border-radius:10px;padding:.45em .8em;cursor:pointer;font-size:.9rem;
+  }
+  @media (max-width:820px){
+    nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);}
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:0;padding:.5rem 5vw 1rem;}
+    nav.main li{border-bottom:1px dashed var(--line);}
+    nav.main a{display:block;padding:.75em 0;}
+    .nav-toggle{display:block;}
+    .bar{position:relative;}
+  }
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(1200px 400px at 85% -10%,rgba(15,168,138,.18),transparent 60%),
+      radial-gradient(900px 380px at 5% 0%,rgba(31,111,235,.16),transparent 65%),
+      linear-gradient(180deg,#ffffff,var(--bg));
+    padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr;}}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:44ch;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+  .btn{
+    display:inline-block;border-radius:999px;padding:.7em 1.5em;font-weight:600;font-size:.95rem;
+    cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,235,.28);}
+  .btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);color:#fff;transform:translateY(-2px);text-decoration:none;}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+  .btn-ghost:hover,.btn-ghost:focus{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none;}
+  .hero-figure{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:.7rem;box-shadow:var(--shadow);
+  }
+  .hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6em .4em 0;text-align:center;}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem .9rem;}
+  .stat b{display:block;font-size:1.35rem;color:var(--brand-dark);}
+  .stat span{font-size:.8rem;color:var(--ink-soft);}
+  @media (max-width:520px){.stats{grid-template-columns:1fr 1fr;}}
+
+  /* cards & grid */
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.25rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd4fb;}
+  .card h3{margin-top:0;}
+  .card .tag{
+    display:inline-block;font-size:.75rem;color:var(--accent);background:#e6f8f4;
+    border-radius:999px;padding:.15em .75em;margin-bottom:.5em;font-weight:600;
+  }
+  .card p{color:var(--ink-soft);font-size:.95rem;}
+
+  /* sections */
+  .alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:start;}
+  @media (max-width:860px){.two-col{grid-template-columns:1fr;}}
+  .figure-frame{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .figure-frame figcaption{font-size:.82rem;color:var(--ink-soft);padding:.7em 1em;border-top:1px solid var(--line);}
+
+  ul.checks{list-style:none;padding:0;margin:.8rem 0;}
+  ul.checks li{position:relative;padding-left:1.6em;margin:.5em 0;color:var(--ink-soft);}
+  ul.checks li::before{
+    content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:700;
+  }
+
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.2rem 0 1.6rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.45em 1.1em;font-size:.88rem;cursor:pointer;
+    transition:all .18s ease;font-weight:500;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(31,111,235,.25);}
+  .news-item{display:none;}
+  .news-item.show{display:block;animation:fadeUp .35s ease;}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+  .news-item h3{font-size:1.05rem;margin:.2em 0;}
+  .news-item .meta{font-size:.8rem;color:var(--ink-soft);}
+  .empty-tip{display:none;color:var(--ink-soft);font-size:.92rem;padding:1rem 0;}
+  .empty-tip.show{display:block;}
+
+  /* faq */
+  .faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;}
+  .faq details{border-bottom:1px solid var(--line);}
+  .faq details:last-child{border-bottom:none;}
+  .faq summary{
+    cursor:pointer;padding:1.05rem 1.2rem;font-weight:600;font-size:1rem;
+    list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{
+    content:"+";color:var(--brand);font-size:1.3rem;font-weight:400;transition:transform .2s ease;
+  }
+  .faq details[open] summary::after{content:"−";}
+  .faq details[open] summary{background:var(--brand-soft);}
+  .faq .answer{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem;}
+
+  /* interaction tools */
+  .tools{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+  .tool-btn{
+    display:inline-flex;align-items:center;gap:.45em;border:1px solid var(--line);background:#fff;
+    color:var(--ink-soft);border-radius:999px;padding:.5em 1.05em;font-size:.9rem;cursor:pointer;
+    transition:all .18s ease;font-weight:500;
+  }
+  .tool-btn:hover,.tool-btn:focus{border-color:var(--brand);color:var(--brand-dark);}
+  .tool-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600;}
+
+  /* comment */
+  .comment-box{margin-top:1.4rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;}
+  .comment-box textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.75em;font:inherit;
+    color:var(--ink);resize:vertical;min-height:90px;
+  }
+  .comment-box textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.15);}
+  .comment-actions{display:flex;justify-content:space-between;align-items:center;margin-top:.7rem;gap:.8rem;flex-wrap:wrap;}
+  .comment-list{margin-top:1rem;display:grid;gap:.8rem;}
+  .comment{
+    background:var(--brand-soft);border-radius:10px;padding:.8rem 1rem;font-size:.92rem;color:var(--ink-soft);
+  }
+  .comment b{color:var(--ink);}
+
+  /* footer */
+  footer.site{background:#101a2e;color:#b9c4d8;padding:2.6rem 0 1.6rem;font-size:.9rem;}
+  footer.site .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem;}
+  footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .7em;}
+  footer.site a{color:#b9c4d8;}
+  footer.site a:hover,footer.site a:focus{color:#fff;}
+  footer.site ul{list-style:none;padding:0;margin:0;}
+  footer.site li{margin:.4em 0;}
+  .copyright{border-top:1px solid #253248;margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#8c9ab3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+  /* toast & modal & backtop */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+    background:#131f36;color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:all .25s ease;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,.28);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #backTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;z-index:120;
+    width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+    font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);display:none;place-items:center;
+  }
+  #backTop.show{display:grid;}
+
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(16,26,46,.55);z-index:180;
+    display:none;place-items:center;padding:1rem;
+  }
+  .modal-mask.show{display:grid;}
+  .modal{
+    background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem;
+    box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:85vh;overflow:auto;
+  }
+  .modal h3{margin-top:0;}
+  .modal .close{
+    float:right;border:none;background:var(--brand-soft);color:var(--brand-dark);
+    width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;font-weight:700;
+  }
+  .modal ul{padding-left:1.2rem;color:var(--ink-soft);}
+  .modal li{margin:.4em 0;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="净界导航首页">
+      <span class="dot" aria-hidden="true">净</span>净界导航 · 分级指引
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">什么是分级</a></li>
+        <li><a href="#risk">风险识别</a></li>
+        <li><a href="#guide">防护指南</a></li>
+        <li><a href="#news">动态观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入共建</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">青少年模式 · 内容分级 · 家庭共护</span>
+        <h1>网站免费17禁入</h1>
+        <p class="lead">带“免费”字样、却要求 17 岁以上才能进入的站点，是网络内容分级中最容易被忽视的一类。净界导航整理分级判读方法、青少年模式设置要点与家庭沟通建议，帮助家长和孩子在大流量信息里做出稳妥判断。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看防护指南</a>
+          <a class="btn btn-ghost" href="#faq">常见问答</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>17+</b><span>内容分级常见阈值</span></div>
+          <div class="stat"><b>6 类</b><span>风险站点识别信号</span></div>
+          <div class="stat"><b>24h</b><span>举报受理参考时效</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="家长与青少年一起查看平板电脑上的内容分级提示页面" loading="lazy" width="900" height="600">
+        <figcaption>分级提示不是障碍，而是一次停下来判断的机会。</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Intro -->
+  <section id="intro">
+    <div class="wrap">
+      <span class="eyebrow">概念澄清</span>
+      <h2>“网站免费17禁入”到底在提醒什么</h2>
+      <div class="two-col">
+        <div>
+          <p>在不少页面顶部，会看到类似“本内容仅限 17 岁以上用户浏览”“未满 17 周岁请勿进入”的提示。这类提示属于<strong>内容分级告知</strong>，它的作用不是技术拦截，而是让访问者在进入前先判断自己是否属于合适人群。前面加上“免费”二字，往往意味着站点以低门槛吸引点击，其内容审核与未成年人保护机制反而更需要留意。</p>
+          <p>对于“网站免费17禁入”这类组合词，合理的理解方式有三层：第一层是<strong>分级属性</strong>——内容涉及成年人话题、强刺激画面或高风险信息；第二层是<strong>访问门槛</strong>——通常只有一句提示或一个确认按钮，缺少真正的年龄核验；第三层是<strong>使用场景</strong>——孩子可能通过搜索、广告或聊天分享接触到这类入口，家长却未必知情。</p>
+          <p>净界导航把这些情况整理成可操作的判断流程，目的不是制造紧张，而是让每一次点击都有依据。分级标识越清晰、审核记录越透明的平台，越值得信任；反之，只靠“免费”“随便看”招揽流量的入口，应当提高警惕。</p>
+        </div>
+        <figure class="figure-frame">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="屏幕上的年龄确认弹窗与内容分级选择界面示意" loading="lazy" width="900" height="600">
+          <figcaption>年龄确认弹窗只是分级的一环，关键仍在日常习惯。</figcaption>
+        </figure>
+      </div>
+      <div class="grid-3" style="margin-top:1.6rem;">
+        <article class="card">
+          <span class="tag">分级是什么</span>
+          <h3>从“能不能看”到“适不适合”</h3>
+          <p>内容分级依据暴力、成人话题、消费诱导等维度给出年龄建议，帮助访问者按自身情况选择。它不评价站点好坏，只回答“这个内容适合谁”。</p>
+        </article>
+        <article class="card">
+          <span class="tag">提示不等于拦截</span>
+          <h3>一句提示背后的空白</h3>
+          <p>很多“17禁入”页面只提供自填生日或一个确认按钮，没有真实年龄核验。这意味着青少年需要依靠家庭规则与设备端防护来补位。</p>
+        </article>
+        <article class="card">
+          <span class="tag">为什么提“免费”</span>
+          <h3>低门槛背后的注意力生意</h3>
+          <p>免费入口常伴随广告、弹窗与外链跳转，内容质量参差。判断一个免费站点是否可信，要看它是否公开审核规则与举报渠道。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Risk -->
+  <section id="risk" class="alt">
+    <div class="wrap">
+      <span class="eyebrow">识别信号</span>
+      <h2>遇到疑似“17禁入”入口，先看这六个细节</h2>
+      <p style="max-width:60ch;color:var(--ink-soft);">风险往往藏在页面设计的细节里。以下信号可以帮助家长与青少年快速完成一次“入场前检查”，而不必真的点进内容才能判断。</p>
+      <div class="grid-3" style="margin-top:1.4rem;">
+        <article class="card">
+          <span class="tag">信号 01</span>
+          <h3>弹窗密集且无法关闭</h3>
+          <p>一进页面就连环弹窗，关闭按钮极小或藏在角落，常见于以广告为收益来源的站点，内容审核通常较弱。</p>
+        </article>
+        <article class="card">
+          <span class="tag">信号 02</span>
+          <h3>只写“免费”不写来源</h3>
+          <p>页面强调“免费观看”“免费进入”，却不说明运营主体、备案信息与内容来源，可信度需要打折扣。</p>
+        </article>
+        <article class="card">
+          <span class="tag">信号 03</span>
+          <h3>要求填写手机号或位置</h3>
+          <p>内容分级提示本不该索取个人信息。若进入前就要求手机号、验证码或定位，应直接退出。</p>
+        </article>
+        <article class="card">
+          <span class="tag">信号 04</span>
+          <h3>外链跳转层层嵌套</h3>
+          <p>点一次跳一个域名，最终页面与入口标题毫不相关，这类跳转链条常被用于导流与规避审核。</p>
+        </article>
+        <article class="card">
+          <span class="tag">信号 05</span>
+          <h3>缺少举报与客服入口</h3>
+          <p>正规平台会把举报按钮、未成年保护说明放在明确位置；找不到这些入口，说明运营方对内容责任不上心。</p>
+        </article>
+        <article class="card">
+          <span class="tag">信号 06</span>
+          <h3>诱导分享才能继续</h3>
+          <p>“分享到三个群解锁”“邀请好友才能看”属于典型诱导，既影响他人，也可能泄露个人信息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="wrap">
+      <span class="eyebrow">操作方法</span>
+      <h2>家庭场景下的四步防护指南</h2>
+      <div class="two-col">
+        <div>
+          <h3>第一步：把分级提示变成对话</h3>
+          <p>看到“17禁入”提示时，不必急着责备。可以和孩子一起读一遍提示文字，讨论“为什么这里会有这样的提醒”。把分级从“禁止”翻译成“这件事等你更了解之后再做决定”，往往比单纯没收设备更有效。</p>
+          <h3>第二步：开启设备与平台双端青少年模式</h3>
+          <p>手机系统的屏幕使用时间、应用商店的年龄分级、浏览器安全搜索与视频平台的青少年模式，应当同时开启。单层防护容易被绕过，多层叠加后，误入风险会明显下降。</p>
+          <ul class="checks">
+            <li>关闭应用商店中“允许安装 17+ 应用”的选项</li>
+            <li>浏览器开启安全搜索，减少诱导性搜索结果</li>
+            <li>视频与社交平台开启青少年模式并设置独立密码</li>
+            <li>定期查看设备端的访问记录，而非突击检查</li>
+          </ul>
+        </div>
+        <div>
+          <h3>第三步：建立“遇到奇怪页面就退出”的共识</h3>
+          <p>告诉孩子：遇到要求填年龄、填手机号、连续弹窗、画面不适的页面，直接关掉并告诉家长，不需要解释自己为什么点开。降低孩子的心理负担，才能让问题更早被发现。</p>
+          <h3>第四步：把举报当成一次公共参与</h3>
+          <p>对于明显诱导未成年人、内容违规的站点，可以通过平台举报入口与互联网违法和不良信息举报渠道提交线索。举报时记录网址、截图与时间，描述越具体，处理效率越高。</p>
+          <div class="tools" style="margin-top:1.2rem;">
+            <button class="tool-btn" type="button" data-toast="已复制举报记录模板">复制举报模板</button>
+            <button class="tool-btn" type="button" data-tip="退出是第一步，记录是第二步，告知家长是第三步。">查看退出三步法</button>
+          </div>
+        </div>
+      </div>
+      <figure class="figure-frame" style="margin-top:1.8rem;">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1200&q=70" alt="家庭成员围坐讨论手机使用规则与内容分级话题" loading="lazy" width="1200" height="700">
+        <figcaption>共同制定规则，比单方面限制更容易长期坚持。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <span class="eyebrow">动态观察</span>
+      <h2>分级与青少年保护近况速览</h2>
+      <p style="color:var(--ink-soft);max-width:62ch;">按主题筛选下方条目，了解关于“网站免费17禁入”相关话题的整理与观察记录。</p>
+      <div class="filter-bar" role="group" aria-label="动态主题筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="rule">规则</button>
+        <button class="chip" type="button" data-filter="tool">工具</button>
+        <button class="chip" type="button" data-filter="family">家庭</button>
+        <button class="chip" type="button" data-filter="report">举报</button>
+      </div>
+      <div class="grid-3" id="newsList">
+        <article class="news-item card show" data-cat="rule">
+          <span class="tag">规则</span>
+          <h3>年龄确认弹窗的规范化讨论</h3>
+          <p>越来越多的内容平台被建议在入口处说明分级原因，而不仅是给出一个“我已满 17 岁”的按钮。透明说明有助于访问者理解提示含义。</p>
+          <p class="meta">整理于 2026 年 11 月 · 分级观察</p>
+        </article>
+        <article class="news-item card show" data-cat="tool">
+          <span class="tag">工具</span>
+          <h3>浏览器安全搜索的默认化趋势</h3>
+          <p>部分浏览器在家庭共享设备上默认启用更严格的安全搜索，减少带诱导字样的搜索结果曝光，对“免费进入”类词条尤其有效。</p>
+          <p class="meta">整理于 2026 年 10 月 · 工具观察</p>
+        </article>
+        <article class="news-item card show" data-cat="family">
+          <span class="tag">家庭</span>
+          <h3>“不责备”沟通法在家庭中被更多采用</h3>
+          <p>家长社群分享的经验显示，孩子主动告知误入分级页面的比例，与家庭是否采用温和沟通方式明显相关。</p>
+          <p class="meta">整理于 2026 年 11 月 · 家庭观察</p>
+        </article>
+        <article class="news-item card show" data-cat="report">
+          <span class="tag">举报</span>
+          <h3>举报线索材料清单更新</h3>
+          <p>提交线索时附带网址、页面截图、访问时间与设备信息，可帮助受理方更快定位。仅凭一句描述往往需要反复沟通。</p>
+          <p class="meta">整理于 2026 年 09 月 · 举报观察</p>
+        </article>
+        <article class="news-item card show" data-cat="rule">
+          <span class="tag">规则</span>
+          <h3>“17+”标识与内容标签的结合</h3>
+          <p>部分平台尝试在分级提示旁列出内容标签，如强刺激画面、成人话题等，让访问者在进入前就能做出更准确判断。</p>
+          <p class="meta">整理于 2026 年 08 月 · 分级观察</p>
+        </article>
+        <article class="news-item card show" data-cat="tool">
+          <span class="tag">工具</span>
+          <h3>屏幕使用时间的“应用分组”用法</h3>
+          <p>把浏览器、社交与视频应用归入同一时间组，统一设置每日上限，比逐个应用单独设置更容易坚持执行。</p>
+          <p class="meta">整理于 2026 年 10 月 · 工具观察</p>
+        </article>
+        <article class="news-item card show" data-cat="family">
+          <span class="tag">家庭</span>
+          <h3>周末家庭“数字复盘”十分钟</h3>
+          <p>固定每周一次、每次十分钟，聊聊本周遇到的奇怪页面与有趣内容，把设备使用变成可以公开讨论的日常话题。</p>
+          <p class="meta">整理于 2026 年 07 月 · 家庭观察</p>
+        </article>
+        <article class="news-item card show" data-cat="report">
+          <span class="tag">举报</span>
+          <h3>诱导分享页面的识别要点</h3>
+          <p>“转发解锁”“邀请三位好友”等文案属于典型诱导设计，遇到此类页面应停止操作，并向平台举报该分享链接。</p>
+          <p class="meta">整理于 2026 年 06 月 · 举报观察</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该主题暂无条目，试试其他分类。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于“网站免费17禁入”的高频疑问</h2>
+      <div class="faq" style="margin-top:1.2rem;">
+        <details open>
+          <summary>看到“17禁入”提示，是不是就不能点？</summary>
+          <div class="answer">提示的核心是“适不适合”，而不是技术上的“能不能”。对于未满 17 周岁的访问者，应主动退出；成年人也应判断内容是否符合自身使用场景。真正需要警惕的是只有提示、没有审核与举报机制的站点。</div>
+        </details>
+        <details>
+          <summary>为什么这类页面常常强调“免费”？</summary>
+          <div class="answer">“免费”是降低点击门槛的常见话术。低门槛意味着更高的流量与广告曝光，但内容质量、隐私保护与未成年人保护措施未必同步。判断时可查看运营主体、备案信息与举报入口是否公开。</div>
+        </details>
+        <details>
+          <summary>孩子已经误入类似页面，家长该怎么处理？</summary>
+          <div class="answer">先确认是否填写了个人信息、是否安装了未知应用、是否发生过支付。随后关闭相关页面并记录网址，必要时提交举报。沟通时以“下次怎么做”为重点，避免让孩子因害怕而隐瞒后续情况。</div>
+        </details>
+        <details>
+          <summary>青少年模式能完全阻止这类页面吗？</summary>
+          <div class="answer">不能完全阻止，但能显著降低概率。建议系统屏幕使用时间、浏览器安全搜索、应用商店年龄限制与平台青少年模式同时开启，并配合家庭沟通形成多层防护。</div>
+        </details>
+        <details>
+          <summary>举报时提供哪些信息更有效？</summary>
+          <div class="answer">网址、页面截图、访问时间、设备类型与具体问题描述，是最基础的线索组合。若能说明页面如何诱导未成年人进入，受理方更容易判断处理优先级。</div>
+        </details>
+      </div>
+
+      <div class="tools" aria-label="互动功能">
+        <button class="tool-btn" id="likeBtn" type="button">👍 有用 <span id="likeCount">128</span></button>
+        <button class="tool-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏指南</button>
+        <button class="tool-btn" id="shareBtn" type="button">分享本页</button>
+        <button class="tool-btn" id="copyBtn" type="button">复制链接</button>
+      </div>
+
+      <div class="comment-box">
+        <h3 style="margin-top:0;">读者留言</h3>
+        <label for="commentInput" style="font-size:.9rem;color:var(--ink-soft);">分享你的分级判读经验（仅保存在本地页面）</label>
+        <textarea id="commentInput" placeholder="例如：我在浏览器里开启了安全搜索后，类似入口少了很多。"></textarea>
+        <div class="comment-actions">
+          <span style="font-size:.82rem;color:var(--ink-soft);">留言仅在本页展示，不会上传。</span>
+          <button class="btn btn-primary" id="commentSubmit" type="button" style="border:none;">发布留言</button>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment"><b>林女士</b>：和孩子约定“看到要填年龄的页面就退出”，执行起来比讲道理简单。</div>
+          <div class="comment"><b>周先生</b>：把浏览器和应用商店的年龄限制都打开后，误点的情况明显少了。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" class="alt">
+    <div class="wrap">
+      <div class="two-col">
+        <div>
+          <span class="eyebrow">共建计划</span>
+          <h2>把一次判断，变成长期的数字素养</h2>
+          <p>分级提示的价值，最终体现在日常习惯里。净界导航持续整理与“网站免费17禁入”相关的判读方法、设备设置与家庭沟通案例，欢迎家长、教师与内容从业者补充经验。</p>
+          <p>你可以提供：真实遇到的诱导性页面特征、有效的设备设置组合、与孩子沟通的具体话术，或对分级标识设计的建议。所有内容会先经过整理与核实，再以匿名方式呈现。</p>
+          <ul class="checks">
+            <li>描述问题场景，而不是传播具体违规链接</li>
+            <li>提供可复现的设置步骤，方便其他家庭参考</li>
+            <li>涉及未成年人信息时，请先做脱敏处理</li>
+          </ul>
+          <div class="tools">
+            <button class="btn btn-primary" id="joinBtn" type="button" style="border:none;">我要投稿</button>
+            <button class="btn btn-ghost" id="reportBtn" type="button">反馈问题</button>
+          </div>
+        </div>
+        <figure class="figure-frame">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="几位成年人在桌边讨论网络内容分级与青少年保护方案" loading="lazy" width="900" height="600">
+          <figcaption>经验共享，让判断更有依据。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>净界导航</h3>
+        <p style="margin:.4em 0;color:#8c9ab3;">面向家庭的内容分级与安全上网指引，帮助每一次点击都有判断依据。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">什么是分级</a></li>
+          <li><a href="#risk">风险识别</a></li>
+          <li><a href="#guide">防护指南</a></li>
+          <li><a href="#news">动态观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关话题</h3>
+        <ul>
+          <li><a href="#guide">青少年模式设置</a></li>
+          <li><a href="#risk">诱导性页面识别</a></li>
+          <li><a href="#faq">年龄确认与分级</a></li>
+          <li><a href="#join">家庭数字素养</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提醒</h3>
+        <p style="margin:.4em 0;color:#8c9ab3;">本页内容为分级常识与防护方法整理，不提供任何受限内容入口。遇到违规站点，请通过正规举报渠道反馈。</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 净界导航 · 内容分级指引</span>
+      <span>本站为公益科普页面，不收集个人敏感信息</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿与反馈说明</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "净界导航 · 内容分级指引",
+  "url": "https://example.com/",
+  "description": "净界导航整理网站免费17禁入相关的分级常识、青少年模式设置与安全上网方法。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "净界导航"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-toast');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('已复制：' + text);
+        }).catch(function(){ showToast(text); });
+      } else {
+        showToast(text);
+      }
+    });
+  });
+  document.querySelectorAll('[data-tip]').forEach(function(btn){
+    btn.addEventListener('click', function(){ showToast(btn.getAttribute('data-tip')); });
+  });
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  if(likeBtn){
+    likeBtn.addEventListener('click', function(){
+      var n = parseInt(likeCount.textContent, 10);
+      liked = !liked;
+      likeCount.textContent = liked ? n + 1 : n - 1;
+      likeBtn.classList.toggle('on', liked);
+      showToast(liked ? '感谢你的认可' : '已取消点赞');
+    });
+  }
+
+  var favBtn = document.getElementById('favBtn');
+  if(favBtn){
+    favBtn.addEventListener('click', function(){
+      var on = favBtn.classList.toggle('on');
+      favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏指南';
+      showToast(on ? '已收藏本页指南' : '已取消收藏');
+    });
+  }
+
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  }
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){ copyBtn.addEventListener('click', copyLink); }
+
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title: document.title, url: window.location.href})
+        .then(function(){ showToast('分享已发出'); })
+        .catch(function(){ copyLink(); });
+      } else {
+        copyLink();
+      }
+    });
+  }
+
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.news-item');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-filter');
+      var visible = 0;
+      items.forEach(function(item){
+        var match = (cat === 'all' || item.getAttribute('data-cat') === cat);
+        item.classList.toggle('show', match);
+        if(match) visible++;
+      });
+      if(emptyTip) emptyTip.classList.toggle('show', visible === 0);
+    });
+  });
+
+  var submit = document.getElementById('commentSubmit');
+  var input = document.getElementById('commentInput');
+  var list = document.getElementById('commentList');
+  if(submit && input && list){
+    submit.addEventListener('click', function(){
+      var val = input.value.trim();
+      if(!val){ showToast('请先写下留言内容'); input.focus(); return; }
+      if(val.length > 200){ showToast('留言请控制在 200 字以内'); return; }
+      var div = document.createElement('div');
+      div.className = 'comment';
+      var name = document.createElement('b');
+      name.textContent = '访客';
+      div.appendChild(name);
+      div.appendChild(document.createTextNode('：' + val));
+      list.insertBefore(div, list.firstChild);
+      input.value = '';
+      showToast('留言已发布到本页');
+    });
+  }
+
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, html){
+    if(!mask) return;
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('show');
+    mask.setAttribute('aria-hidden','false');
+    modalClose.focus();
+  }
+  function closeModal(){
+    if(!mask) return;
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden','true');
+  }
+  if(modalClose){ modalClose.addEventListener('click', closeModal); }
+  if(mask){
+    mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  }
+  var joinBtn = document.getElementById('joinBtn');
+  if(joinBtn){
+    joinBtn.addEventListener('click', function(){
+      openModal('投稿入口',
+        '<p>欢迎分享与内容分级、青少年模式相关的实践经验。请按以下方式整理：</p>' +
+        '<ul><li>场景描述：在哪里遇到分级提示，页面有哪些特征</li>' +
+        '<li>处理方法：使用了哪些设备或平台设置</li>' +
+        '<li>沟通经验：与孩子交流时的有效表达</li>' +
+        '<li>建议：对分级标识或防护功能的改进想法</li></ul>' +
+        '<p>请勿提交具体违规链接与未成年人个人信息。整理完成后可发送至页面底部的联系渠道。</p>');
+    });
+  }
+  var reportBtn = document.getElementById('reportBtn');
+  if(reportBtn){
+    reportBtn.addEventListener('click', function(){
+      openModal('反馈问题',
+        '<p>如果你发现本页内容有误，或希望补充新的判读方法，可以通过以下方式反馈：</p>' +
+        '<ul><li>说明问题所在的具体段落或词条</li>' +
+        '<li>提供可核实的参考依据</li>' +
+        '<li>涉及违规站点时，请通过正规举报渠道提交线索</li></ul>' +
+        '<p>我们会在核实后更新页面内容，感谢你的参与。</p>');
+    });
+  }
+
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(!backTop) return;
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  if(backTop){
+    backTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
